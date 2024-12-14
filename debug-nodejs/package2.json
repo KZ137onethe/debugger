@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "debug:chrome": "node --inspect-brk ./index.js"
+    "debug:vscode": "node --inspect-brk=8888 ./index.js"
   },
   "keywords": [],
   "author": "",

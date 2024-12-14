@@ -5,9 +5,27 @@
     "version": "0.2.0",
     "configurations": [
         {
+            "name": "调试 Node.js 代码 - 手动",
+            "port": 8888,
+            "request": "attach",
+            "skipFiles": [
+                "<node_internals>/**"
+            ],
+            "type": "node"
+        },
+        {
+            "name": "调试 Node.js 服务端代码 - 手动",
+            "port": 8880,
+            "request": "attach",
+            "skipFiles": [
+                "<node_internals>/**"
+            ],
+            "type": "node"
+        },
+        {
+            "name": "调试 Node.js 代码 - 自动",
             "type": "node",
             "request": "launch",
-            "name": "调试 Node.js 代码",
             "skipFiles": [
                 "<node_internals>/**"
             ],
